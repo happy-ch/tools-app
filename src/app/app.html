@@ -1,0 +1,19 @@
+<header>
+  <h1> {{ pageHeader }} </h1>
+</header>
+
+<nav>
+ <ul>
+  <li><a routerLink="/"> Home</a></li>
+  <li><a routerLink="/about"> About</a></li>
+  <li><a routerLink="/counter"> Counter Tool</a></li>
+  <li><a routerLink="/calcTool"> Calc Tool</a></li> </ul>
+</nav>
+
+<!-- the different pages will be displayed here -->
+<router-outlet></router-outlet>
+
+<br> <br><br><br>
+<footer>
+  <small> &copy; {{ year }}  {{companyName }}</small>
+</footer>
